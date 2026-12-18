@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>LOX Playground — Java Tree-Walk Interpreter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="mark">L</span><div><strong>LOX Playground</strong><small>Java tree-walk interpreter</small></div></div>
+    <a class="github" href="https://craftinginterpreters.com/" target="_blank" rel="noreferrer">Language reference ↗</a>
+  </header>
+  <main>
+    <section class="intro">
+      <div class="eyebrow">MCA MINI PROJECT · JAVA</div>
+      <h1>Write a little Lox.<br><span>See how an interpreter runs it.</span></h1>
+      <p>Type a program, press Run, and inspect the output. This hosted demo uses a Java interpreter API.</p>
+    </section>
+    <section class="workspace">
+      <div class="editor-panel">
+        <div class="panel-head"><span><i></i> main.lox</span><div class="actions"><button id="reset" class="quiet">Reset</button><button id="run" class="run">▶ Run</button></div></div>
+        <textarea id="source" spellcheck="false" aria-label="Lox source code">var name = "Lox";
+print "Hello, " + name + "!";
+
+var total = 0;
+var i = 1;
+while (i <= 5) {
+  total = total + i;
+  i = i + 1;
+}
+print "Sum from 1 to 5:";
+print total;</textarea>
+        <div class="editor-foot"><span>Java · Tree-walk execution</span><span id="status">Ready</span></div>
+      </div>
+      <div class="output-panel">
+        <div class="panel-head"><span>Console output</span><button id="clear" class="quiet">Clear</button></div>
+        <pre id="output">Run your program to see output here.</pre>
+        <div class="hint"><strong>Try next</strong><p>Change the loop limit, create a variable, or test an expression such as <code>print 1 + 2 * 3;</code></p></div>
+      </div>
+    </section>
+    <section class="examples">
+      <h2>Example programs</h2>
+      <div class="example-grid">
+        <button class="example" data-example="arithmetic"><strong>Arithmetic</strong><span>Operator precedence</span></button>
+        <button class="example" data-example="scope"><strong>Variables & scope</strong><span>Nested blocks</span></button>
+        <button class="example" data-example="condition"><strong>Conditions</strong><span>if / else branches</span></button>
+        <button class="example" data-example="loop"><strong>While loop</strong><span>Repeated execution</span></button>
+      </div>
+    </section>
+    <footer>LOX educational demo · Built with Java 17 and browser technologies · Not a production language runtime.</footer>
+  </main>
+  <script src="app.js"></script>
+</body></html>
